@@ -31,21 +31,21 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Click the PDF icon on the right to download my full CV.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
         },{id: "nav-volunteering",
           title: "volunteering",
-          description: "International volunteer service. Edit the entries in _data/volunteering.yml.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/volunteering/";
           },
         },{id: "nav-awards",
           title: "awards",
-          description: "Honors and awards. Edit the list in _data/awards.yml.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/awards/";
@@ -87,6 +87,26 @@ ninja.data = [{
           description: "A single-PCB driving and sensing module for a mode-matched MEMS gyroscope, with ~75% lower power and ~2.6% angular-velocity error.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_mems_gyroscope_interface/";
+            },},{id: "volunteering-post-disaster-relief-volunteer",
+          title: 'Post-Disaster Relief Volunteer',
+          description: "Helped disaster victims in Hualien restore their homes.",
+          section: "Volunteering",handler: () => {
+              window.location.href = "/volunteering/disaster-relief-hualien/";
+            },},{id: "volunteering-captain-ict-education-project-eswatini-pilot-team",
+          title: 'Captain, ICT Education Project - Eswatini Pilot Team',
+          description: "Led the Eswatini pilot team of National Tsing Hua University's 2024 ICT Education Project.",
+          section: "Volunteering",handler: () => {
+              window.location.href = "/volunteering/ict-education-eswatini/";
+            },},{id: "volunteering-captain-ict-education-project-kenya-b-team",
+          title: 'Captain, ICT Education Project - Kenya B Team',
+          description: "Led the Kenya B team of National Tsing Hua University's 2024 ICT Education Project.",
+          section: "Volunteering",handler: () => {
+              window.location.href = "/volunteering/ict-education-kenya/";
+            },},{id: "volunteering-tutoring-volunteer",
+          title: 'Tutoring Volunteer',
+          description: "Weekly academic tutoring for children from Sudan in Hsinchu.",
+          section: "Volunteering",handler: () => {
+              window.location.href = "/volunteering/tutoring-hsinchu/";
             },},{
         id: 'social-cv',
         title: 'CV',
@@ -100,6 +120,20 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("mailto:%6E%69%65%6E%63%68%65%6E%67%77%75@%74%75%64%65%6C%66%74.%6E%6C", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/nien-cheng-sam-wu-40ba13238", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/robonien", "_blank");
         },
       },{
       id: 'light-theme',
