@@ -27,6 +27,10 @@ nav_order: 3
                 alt=alt_text
                 class="card-img-top"
               %}
+            {% else %}
+              <div class="card-img-placeholder" aria-hidden="true">
+                <i class="{{ entry.icon | default: 'fa-solid fa-hand-holding-heart' }}"></i>
+              </div>
             {% endif %}
             <div class="card-body">
               <h2 class="card-title">{{ entry.title }}</h2>
@@ -57,6 +61,16 @@ nav_order: 3
     display: block;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+  }
+  /* Card without a picture: same 16:9 frame with an icon (front matter `icon`), so rows stay aligned */
+  .volunteering .card-img-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16 / 9;
+    background: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
+    color: var(--global-theme-color);
+    font-size: 3rem;
   }
   .volunteering .card-title {
     font-size: 1.15rem;

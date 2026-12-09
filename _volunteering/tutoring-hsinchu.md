@@ -4,7 +4,7 @@ description: Weekly academic tutoring for children from Sudan in Hsinchu.
 organization: Taiwan Star Character Development Association
 location: Hsinchu, Taiwan
 period: Dec 2025 – Jan 2026
-img: assets/img/volunteering/tutoring-hsinchu-card.jpg # picture at the top of the card
+icon: fa-solid fa-book-open # shown at the top of the card when there is no img
 importance: 1
 ---
 
