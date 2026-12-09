@@ -35,4 +35,12 @@ Before TU Delft, I earned my B.S. in Power Mechanical Engineering at National Ts
 
 **Research interests:** robot learning, world models, hierarchical planning and whole-body control, aerial and mobile manipulation.
 
-Outside the lab, I joined NTHU's international volunteer team in Kenya and led its pilot team to Eswatini ([volunteering]({{ '/volunteering/' | relative_url }})), and I play tennis for my university team ([awards]({{ '/awards/' | relative_url }})).
+Outside the lab, I captained NTHU's ICT Education volunteer teams in Kenya and Eswatini ([volunteering]({{ '/volunteering/' | relative_url }})), and I play tennis for my university team ([awards]({{ '/awards/' | relative_url }})).
+
+<style>
+  /* Top-left of the navbar on this page: keep only the LinkedIn and GitHub icons
+     (the bottom of the page still shows every link in _data/socials.yml). */
+  .navbar-brand.social a:not([href*="linkedin.com"]):not([href*="github.com"]) {
+    display: none;
+  }
+</style>

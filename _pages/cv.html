@@ -1,0 +1,29 @@
+---
+layout: none
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 2
+sitemap: false
+---
+{%- comment -%}
+  The CV tab in the navbar opens this page, which sends the browser straight to the PDF.
+  The PDF path comes from cv_pdf in _data/socials.yml, so a new PDF only needs to be changed there.
+{%- endcomment -%}
+{%- assign pdf = site.data.socials.cv_pdf | relative_url -%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CV</title>
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url={{ pdf }}">
+    <link rel="canonical" href="{{ pdf | absolute_url }}">
+    <script>
+      location.replace("{{ pdf }}");
+    </script>
+  </head>
+  <body>
+    <p><a href="{{ pdf }}">Open my CV (PDF)</a></p>
+  </body>
+</html>

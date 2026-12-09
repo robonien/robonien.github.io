@@ -1,24 +1,31 @@
 # Content of the Awards page (/awards/).
 # Each group becomes a card; items are shown in the order written here (put the newest first).
 # Fields per item:
-#   date:    free text shown in the badge, e.g. "May 2025" or "2024"
+#   date:    free text shown under the title, e.g. "May 2025" or "2024"
 #   title:   award name (required)
 #   awarder: who gave it
 #   summary: one or two sentences (Markdown allowed)
 #   url:     optional link on the title
-#   image:   optional photo, e.g. assets/img/awards/mei-medal.jpg
-#            (scanned certificates can show your student ID or other personal details; check before uploading)
+#   image:     the whole photo, opened when the square picture on the left is clicked,
+#              e.g. assets/img/awards/mei-medal.jpg (without it an award icon is shown)
+#   thumbnail: optional square crop for the left, e.g. assets/img/awards/mei-medal-thumb.jpg
+#              (if left out, the middle of `image` is cropped to a square)
+#   Scanned certificates can show your student ID or other personal details; check before uploading.
 
 - category: Academic Honors
   items:
     - date: May 2025
       title: Dr. I-Chi Mei Memorial Medal
       awarder: National Tsing Hua University
+      image: assets/img/awards/mei-medal.jpg
+      thumbnail: assets/img/awards/mei-medal-thumb.jpg
       summary: NTHU's highest honor for graduating students, awarded for excellence in both academic performance and leadership in campus activities.
 
     - date: Mar 2024
       title: Academic Excellence Award
       awarder: National Tsing Hua University, Department of Power Mechanical Engineering
+      image: assets/img/awards/academic-excellence-award.jpg
+      thumbnail: assets/img/awards/academic-excellence-award-thumb.jpg
       summary: Awarded for outstanding academic performance in the Fall 2023 semester. # TODO add other semesters if you received it more than once
 
 - category: Service & Leadership
@@ -27,35 +34,56 @@
       title: Distinguished Award, Needs Assessment & Response Plan
       awarder: Ministry of Education, Taiwan
       summary: Youth Overseas Volunteer Service Outstanding Team Competition, as part of NTHU's 2024 Eswatini pilot team.
+      image: assets/img/awards/moe-2024-distinguished-needs-assessment.jpg
+      thumbnail: assets/img/awards/moe-2024-distinguished-needs-assessment-thumb.jpg
 
     - date: Dec 2024
-      title: Excellence Award ×2, Team Building & Legacy; Service Impact & Evaluation
+      title: Excellence Award, Team Building & Legacy
       awarder: Ministry of Education, Taiwan
       summary: Youth Overseas Volunteer Service Outstanding Team Competition, as part of NTHU's 2024 Kenya team.
+      image: assets/img/awards/moe-2024-excellence-team-building.jpg
+      thumbnail: assets/img/awards/moe-2024-excellence-team-building-thumb.jpg
+
+    - date: Dec 2024
+      title: Excellence Award, Service Impact & Evaluation
+      awarder: Ministry of Education, Taiwan
+      summary: Youth Overseas Volunteer Service Outstanding Team Competition, as part of NTHU's 2024 Kenya team.
+      image: assets/img/awards/moe-2024-excellence-service-impact.jpg
+      thumbnail: assets/img/awards/moe-2024-excellence-service-impact-thumb.jpg
 
     - date: Dec 2024
       title: NTHU International Public Service Leader
       awarder: National Tsing Hua University
       summary: Selected as one of NTHU's 2024 International Public Service Leaders to represent the university in international volunteer service in Kenya and Eswatini.
+      image: assets/img/awards/nthu-2024-public-service-leader.jpg
+      thumbnail: assets/img/awards/nthu-2024-public-service-leader-thumb.jpg
 
     - date: Dec 2024
       title: Tzu Chi Foundation "Young善行動" Volunteer Grant
       awarder: Buddhist Tzu Chi Charity Foundation
-      summary: Our Kenya IT Service project was selected for the foundation's 2024 college volunteer service grant program.
+      summary: Our ICT Education Project in Kenya was selected for the foundation's 2024 college volunteer service grant program.
+      image: assets/img/awards/tzu-chi-2024-young-grant.jpg
+      thumbnail: assets/img/awards/tzu-chi-2024-young-grant-thumb.jpg
 
     - date: Sep 2024
-      title: Certificate of Appreciation
+      title: ASUS Foundation Youth International Volunteer Program
       awarder: ASUS Foundation
-      summary: For outstanding enthusiasm and dedication in the 2024 ASUS Foundation Youth International Volunteer Program.
+      summary: Certificate of Appreciation for outstanding enthusiasm and dedication in the foundation's 2024 Youth International Volunteer Program.
+      image: assets/img/awards/asus-foundation-2024-appreciation.jpg
+      thumbnail: assets/img/awards/asus-foundation-2024-appreciation-thumb.jpg
 
 - category: Athletics
   items:
+    - date: May 2025
+      title: Gold Medal (1st Place), Men's Team Tennis
+      awarder: 2025 National Intercollegiate Athletic Games, Taiwan
+      image: assets/img/awards/niag-2025-tennis-gold.jpg
+      thumbnail: assets/img/awards/niag-2025-tennis-gold-thumb.jpg
+      summary: General Division team event, representing National Tsing Hua University.
+
     - date: May 2024
       title: Bronze Medal (3rd Place), Men's Team Tennis
       awarder: 2024 National Intercollegiate Athletic Games, Taiwan
-      summary: General Division team event, representing National Tsing Hua University.
-
-    - date: Apr 2024
-      title: 2nd Place, Men's Team Tennis, Central Region Championship
-      awarder: 2024 National Intercollegiate Athletic Games, Taiwan (certificate issued by the Ministry of Education)
+      image: assets/img/awards/niag-2024-tennis-bronze.jpg
+      thumbnail: assets/img/awards/niag-2024-tennis-bronze-thumb.jpg
       summary: General Division team event, representing National Tsing Hua University.

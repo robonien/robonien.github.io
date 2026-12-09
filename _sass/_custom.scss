@@ -1,0 +1,16 @@
+// Site-wide style tweaks on top of the al-folio theme, loaded last by assets/css/main.scss.
+
+// Always reserve room for the vertical scrollbar. Without this, short pages (no scrollbar)
+// are laid out a few pixels wider and shifted compared with long pages such as About,
+// so the navbar and content jump sideways when switching tabs.
+html {
+  scrollbar-gutter: stable;
+}
+
+// Keep every navbar tab the same width whether or not it is the current page. The theme makes
+// the current tab bolder, which widens it and nudges the other tabs sideways when switching
+// pages; a thin text outline gives the same heavier look without changing the text width.
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  font-weight: inherit;
+  -webkit-text-stroke: 0.4px currentColor;
+}
