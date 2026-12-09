@@ -5,10 +5,10 @@ description: Research assistant work on magnetic detection for 3D scanning probe
 img: assets/img/project/magnetic-detection-overview.png # picture at the top of the card (or use video: for a clip)
 importance: 4
 category: work
-organization: National Tsing Hua University
-location: Hsinchu, Taiwan
+organization: Control & Micromanipulation Lab @ NTHU
+location: Control & Micromanipulation Lab @ NTHU
 period: Feb – Jun 2025
-advisor: "Prof. Chia-Hsiang Menq (National Tsing Hua University)"
+advisor: "Prof. Chia-Hsiang Menq"
 keywords: [Scanning Probe Microscopy, Magnetic Detection, FPGA, ADC/DAC, Hardware Integration]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Code

@@ -8,6 +8,7 @@ category: course
 organization: Planning & Decision Making (RO47005), TU Delft
 location: Delft, Netherlands
 period: Q2 2026
+advisor: "Prof. Javier Alonso-Mora"
 keywords: [Nonlinear MPC, Trajectory Optimization, Quadrotor, SE(3) Control, gym-pybullet-drones]
 links: # shown on the card after "Details"; one entry per link
   - name: Code
