@@ -1,0 +1,13 @@
+# The deploy workflow pins each action to a commit SHA. Dependabot opens a pull
+# request when a new release comes out, updating both the SHA and its "# vX.Y.Z"
+# comment; the build runs on that pull request (without deploying) as a check.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns:
+          - "*"
