@@ -13,6 +13,10 @@
   .volunteering-meta i {
     color: var(--global-theme-color);
   }
+  /* the page layout always prints the description; hide it when an entry has none */
+  .post-description:empty {
+    display: none;
+  }
 </style> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Nien-Cheng (Sam) Wu. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
@@ -128,12 +132,12 @@ ninja.data = [{
               window.location.href = "/volunteering/disaster-relief-hualien/";
             },},{id: "volunteering-captain-ict-education-project-eswatini-pilot-team",
           title: 'Captain, ICT Education Project - Eswatini Pilot Team',
-          description: "Led the Eswatini pilot team of National Tsing Hua University's 2024 ICT Education Project.",
+          description: "",
           section: "Volunteering",handler: () => {
               window.location.href = "/volunteering/ict-education-eswatini/";
             },},{id: "volunteering-captain-ict-education-project-kenya-b-team",
           title: 'Captain, ICT Education Project - Kenya B Team',
-          description: "Led the Kenya B team of National Tsing Hua University's 2024 ICT Education Project.",
+          description: "",
           section: "Volunteering",handler: () => {
               window.location.href = "/volunteering/ict-education-kenya/";
             },},{id: "volunteering-tutoring-volunteer",
