@@ -40,7 +40,7 @@ nav_order: 3
                 {% if entry.location and entry.period %}&nbsp;·&nbsp;{% endif %}
                 {% if entry.period %}{{ entry.period }}{% endif %}
               </p>
-              <p class="card-text">{{ entry.description }}</p>
+              {% if entry.description %}<p class="card-text">{{ entry.description }}</p>{% endif %}
             </div>
           </div>
         </a>
