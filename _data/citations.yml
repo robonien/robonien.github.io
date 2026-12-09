@@ -1,0 +1,5 @@
+# Google Scholar citation counts, read by the publications layout.
+# Empty for now; fill it once you have publications (see the al-folio docs on update_scholar_citations).
+metadata:
+  last_updated: ""
+papers: {}

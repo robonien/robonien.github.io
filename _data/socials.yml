@@ -1,0 +1,10 @@
+# Social links shown as icons at the bottom of the About page, in the order defined here.
+# Full list of supported keys: https://github.com/george-gca/jekyll-socials
+cv_pdf: /assets/pdf/Nien_Cheng_Wu_CV_2026_one_page.pdf # path to your CV PDF file
+email: nienchengwu@tudelft.nl # your email address
+# TODO: uncomment and fill in the ones you want to show
+# linkedin_username: your-linkedin-id # the part after linkedin.com/in/
+# github_username: your-github-username
+# scholar_userid: XXXXXXXXXXXX # Google Scholar ID (the "user=" part of your profile URL)
+# orcid_id: 0000-0000-0000-0000
+# x_username: your-x-handle

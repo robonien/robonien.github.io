@@ -1,0 +1,37 @@
+---
+layout: page
+title: Interface Circuit for a Piezoelectric MEMS Gyroscope
+description: A single-PCB driving and sensing module for a mode-matched MEMS gyroscope, with ~75% lower power and ~2.6% angular-velocity error.
+# img: assets/img/projects/mems-gyro.jpg  # TODO: card thumbnail (e.g. a photo of the PCB)
+importance: 5
+category: research
+related_publications: false
+---
+
+**National Tsing Hua University** · Advisor: Prof. Sheng-Shian Li · Sep 2023 – Jan 2025
+
+## Overview
+
+<!-- TODO: 2–3 sentences on the problem: why does a MEMS gyroscope need a dedicated interface circuit? -->
+
+I designed the driving and sensing electronics for a piezoelectric mode-matched MEMS gyroscope and integrated them with the RF MEMS chip on a single PCB module, so the gyroscope no longer depends on bulky lab instruments.
+
+## What I did
+
+- Integrated the driving circuit, sensing circuit, and RF MEMS gyroscope chip onto a single PCB module, improving portability.
+- Designed a noise-driven self-sustained oscillator circuit that removes the need for a lock-in amplifier and cuts system power consumption by **~75%**.
+- Implemented a demodulation-based sensing circuit that removes quadrature error and high-frequency noise, lowering angular-velocity measurement error from an unquantifiable level to **~2.6%**.
+
+{% comment %}
+TODO: add photos of the PCB, a block diagram, or measurement plots (put files in assets/img/projects/),
+then move this block out of the comment tags:
+
+## Media
+
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/mems-pcb.jpg" title="PCB module" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">Caption here.</div>
+{% endcomment %}
