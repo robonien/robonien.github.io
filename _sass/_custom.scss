@@ -21,3 +21,9 @@ html {
 .navbar-brand.title .font-weight-bold {
   font-weight: inherit !important;
 }
+
+// The CV is not finished yet: keep the CV tab in the navbar, but make clicking it do nothing.
+// Delete this rule once the CV is ready (see _pages/cv.html).
+.navbar .navbar-nav .nav-link[href$="/cv/"] {
+  pointer-events: none;
+}

@@ -1,5 +1,5 @@
 ---
-layout: none
+layout: page
 permalink: /cv/
 title: CV
 nav: true
@@ -7,23 +7,12 @@ nav_order: 2
 sitemap: false
 ---
 {%- comment -%}
-  The CV tab in the navbar opens this page, which sends the browser straight to the PDF.
-  The PDF path comes from cv_pdf in _data/socials.yml, so a new PDF only needs to be changed there.
+  The CV is not finished, so it is switched off for now:
+  - the CV tab stays in the navbar, but clicking it does nothing (see the end of _sass/_custom.scss);
+  - cv_pdf is commented out in _data/socials.yml, so the About page shows no CV icon;
+  - this page no longer redirects to the PDF.
+
+  To turn it back on: restore the previous version of this file from git (git log -p -- _pages/cv.html),
+  uncomment cv_pdf in _data/socials.yml, and delete the CV rule at the end of _sass/_custom.scss.
 {%- endcomment -%}
-{%- assign pdf = site.data.socials.cv_pdf | relative_url -%}
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>CV</title>
-    <meta name="robots" content="noindex">
-    <meta http-equiv="refresh" content="0; url={{ pdf }}">
-    <link rel="canonical" href="{{ pdf | absolute_url }}">
-    <script>
-      location.replace("{{ pdf }}");
-    </script>
-  </head>
-  <body>
-    <p><a href="{{ pdf }}">Open my CV (PDF)</a></p>
-  </body>
-</html>
+<p>My CV is being updated and will be posted here soon.</p>

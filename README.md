@@ -11,7 +11,7 @@
 | About 頁的 news | `_news/*.md`（一則一個檔案） |
 | 社群連結圖示（email、LinkedIn、GitHub…） | `_data/socials.yml` |
 | Projects 卡片與內頁 | `_projects/*.md`（`importance` 決定排序） |
-| CV（導覽列的 CV 直接打開 PDF） | `assets/pdf/` 裡的 PDF（檔名改了只要改 `_data/socials.yml` 的 `cv_pdf`） |
+| CV（目前停用：導覽列的 CV 點了沒反應，恢復方式見 `_pages/cv.html`） | `assets/pdf/` 裡的 PDF（檔名改了只要改 `_data/socials.yml` 的 `cv_pdf`） |
 | Volunteering 卡片與內頁（每篇一個檔案，內文可以寫成 blog） | `_volunteering/*.md`（`importance` 決定排序） |
 | Awards | `_data/awards.yml` |
 | 大頭照 | `assets/img/prof_pic.jpg` |
