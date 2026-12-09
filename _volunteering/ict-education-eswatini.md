@@ -4,7 +4,7 @@ description: Led the Eswatini pilot team of National Tsing Hua University's 2024
 organization: NTHU International Volunteer Team
 location: Eswatini
 period: Aug 2024
-icon: fa-solid fa-laptop-code # shown at the top of the card when there is no img
+img: assets/img/volunteering/ict-education-eswatini-card.jpg # picture at the top of the card (children seen only from behind)
 importance: 3
 ---
 
