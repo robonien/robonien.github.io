@@ -33,7 +33,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "projects",
-          description: "Research and engineering projects. Click a card for details.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -71,7 +71,12 @@ ninja.data = [{
           section: "News",},{id: "news-started-working-with-sihao-sun-at-the-amr-lab-tu-delft-on-world-models-for-aerial-manipulation",
           title: 'Started working with Sihao Sun at the AMR Lab, TU Delft, on world...',
           description: "",
-          section: "News",},{id: "projects-world-model-for-aerial-manipulation",
+          section: "News",},{id: "projects-magnetic-detection-for-3d-scanning-probe-microscopy",
+          title: 'Magnetic Detection for 3D Scanning Probe Microscopy',
+          description: "Research assistant work on magnetic detection for 3D scanning probe microscopy of live cells, covering ADC/DAC integration and FPGA-based control debugging.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/10_magnetic_detection_scanning_probe_microscopy/";
+            },},{id: "projects-world-model-for-aerial-manipulation",
           title: 'World Model for Aerial Manipulation',
           description: "JEPA world models that plan from wrist-camera images, with a learned latent subgoal generator for long-horizon pick-and-place.",
           section: "Projects",handler: () => {
@@ -96,6 +101,26 @@ ninja.data = [{
           description: "A single-PCB driving and sensing module for a mode-matched MEMS gyroscope, with ~75% lower power and ~2.6% angular-velocity error.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_mems_gyroscope_interface/";
+            },},{id: "projects-near-minimum-time-mpc-based-indoor-quadrotor-navigation",
+          title: 'Near-Minimum-Time MPC-based Indoor Quadrotor Navigation',
+          description: "A hierarchical planner–controller for fast, obstacle-avoiding quadrotor flight in gym-pybullet-drones, from near-minimum-time trajectory optimization to nonlinear MPC and SE(3) control.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_near_minimum_time_mpc_quadrotor/";
+            },},{id: "projects-loudspeaker-compensation-filter-design",
+          title: 'Loudspeaker Compensation Filter Design',
+          description: "A digital compensation filter that corrects a loudspeaker–air–microphone system toward a desired model, extending the low end with a linear phase response.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_dsp_loudspeaker_compensation/";
+            },},{id: "projects-lane-prediction-model-training",
+          title: 'Lane Prediction Model Training',
+          description: "A lightweight CNN–RNN network for path, lane, and lead-vehicle prediction from driving video, aiming to match a pre-trained supercombo model with far less data and compute.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_lane_prediction_model/";
+            },},{id: "projects-mechanical-engineering-intern",
+          title: 'Mechanical Engineering Intern',
+          description: "Designed and prototyped an innovative gaming peripheral with the design thinking framework, from 3D CAD and embedded control to a production-ready prototype.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_logitech_mechanical_engineering_intern/";
             },},{id: "volunteering-post-disaster-relief-volunteer",
           title: 'Post-Disaster Relief Volunteer',
           description: "Helped disaster victims in Hualien restore their homes.",
