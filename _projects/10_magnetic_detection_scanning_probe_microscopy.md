@@ -1,21 +1,20 @@
 ---
-layout: page
-title: Magnetic Detection for 3D Scanning Probe Microscopy
+layout: project
+title: Research Assistant
 description: Research assistant work on magnetic detection for 3D scanning probe microscopy of live cells, covering ADC/DAC integration and FPGA-based control debugging.
 img: assets/img/project/magnetic-detection-overview.png # picture at the top of the card (or use video: for a clip)
 importance: 4
-category: research
+category: work
 organization: National Tsing Hua University
 location: Hsinchu, Taiwan
 period: Feb – Jun 2025
+advisor: "Prof. Chia-Hsiang Menq (National Tsing Hua University)"
 keywords: [Scanning Probe Microscopy, Magnetic Detection, FPGA, ADC/DAC, Hardware Integration]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Code
 #     url: https://...
 related_publications: false
 ---
-
-**National Tsing Hua University** · Research Assistant · Advisor: Prof. Chia-Hsiang Menq · Feb – Jun 2025
 
 ## Overview
 

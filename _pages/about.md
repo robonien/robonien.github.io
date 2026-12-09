@@ -27,7 +27,7 @@ latest_posts:
 
 <!-- TODO: This bio is a first draft generated from your CV. Rewrite it in your own voice. -->
 
-Hi! I'm Nien-Cheng (Sam) Wu, an M.Sc. student in Robotics at Delft University of Technology (TU Delft).
+Hi! I'm Nien-Cheng Wu, an M.Sc. student in Robotics at Delft University of Technology (TU Delft).
 
 I work with [Dr. Sihao Sun](https://sihaosun.github.io/) at the [AMR Lab](https://autonomousrobots.nl/) on **world models for aerial manipulation**. Remotely, I'm working with Morris Chen ([CSL @ Taipei Tech](https://www.csltaipeitech.com/)) and [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/) ([REx Lab @ MIT](https://roboticexplorationlab.org/)) on **Pineapple wheeled bipedal robot loco-manipulation**.
 

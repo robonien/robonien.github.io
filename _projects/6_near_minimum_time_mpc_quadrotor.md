@@ -1,20 +1,19 @@
 ---
-layout: page
-title: Near-Minimum-Time MPC-based Indoor Quadrotor Navigation
+layout: project
+title: Near-Minimum-Time MPC-based Quadrotor Navigation
 description: A hierarchical planner–controller for fast, obstacle-avoiding quadrotor flight in gym-pybullet-drones, from near-minimum-time trajectory optimization to nonlinear MPC and SE(3) control.
+video: assets/video/near-minimum-time-mpc-card.mp4 # card video: short, muted loop (or use img: for a picture)
 importance: 6
 category: course
 organization: Planning & Decision Making (RO47005), TU Delft
 location: Delft, Netherlands
-period: Nov 2026 – present
+period: Q2 2026
 keywords: [Nonlinear MPC, Trajectory Optimization, Quadrotor, SE(3) Control, gym-pybullet-drones]
-# links: # shown on the card after "Details"; one entry per link
-#   - name: Code
-#     url: https://...
+links: # shown on the card after "Details"; one entry per link
+  - name: Code
+    url: https://github.com/robonien/pdm-final-project-g6
 related_publications: false
 ---
-
-**TU Delft** · Course project, RO47005 Planning & Decision Making · Team of 4 · Nov 2026 – present
 
 ## Overview
 

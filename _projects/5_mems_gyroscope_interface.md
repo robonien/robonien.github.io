@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: Interface Circuit for a Piezoelectric MEMS Gyroscope
 description: A single-PCB driving and sensing module for a mode-matched MEMS gyroscope, with ~75% lower power and ~2.6% angular-velocity error.
 img: assets/img/project/mems-gyroscope-card.jpg # picture at the top of the card (or use video: for a clip)
@@ -8,14 +8,13 @@ category: research
 organization: National Tsing Hua University
 location: Hsinchu, Taiwan
 period: Sep 2023 – Jan 2025
+advisor: "Prof. Sheng-Shian Li (National Tsing Hua University)"
 keywords: [MEMS Gyroscope, PCB Design, Analog Circuits, Oscillator, Demodulation]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Report
 #     url: https://...
 related_publications: false
 ---
-
-**National Tsing Hua University** · Advisor: Prof. Sheng-Shian Li · Sep 2023 – Jan 2025
 
 ## Overview
 

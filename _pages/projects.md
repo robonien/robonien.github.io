@@ -6,8 +6,9 @@ nav: true
 nav_order: 1
 # Each project file in _projects/ sets `category:` to one of the keys below;
 # sections are shown in this order, and cards inside a section by `importance`.
-# A card shows the file's video (or img), title, organization, location, period,
-# description (one sentence), keywords, and a "Details" link followed by its `links:`.
+# A card shows the file's video (or img), title, organization, period, description
+# (one sentence), keywords, and a "Details" link followed by its `links:`.
+# `location` is shown only on the project's own page.
 # A card video plays muted and on loop while it is on screen: keep it a short clip.
 project_sections:
   - key: research
@@ -48,8 +49,6 @@ project_sections:
             <h2 class="card-title"><a class="card-main-link" href="{{ project_url }}">{{ project.title }}</a></h2>
             <p class="card-meta">
               {% if project.organization %}<strong>{{ project.organization }}</strong><br>{% endif %}
-              {% if project.location %}<i class="fa-solid fa-location-dot"></i> {{ project.location }}{% endif %}
-              {% if project.location and project.period %}&nbsp;·&nbsp;{% endif %}
               {% if project.period %}{{ project.period }}{% endif %}
             </p>
             <p class="card-text">{{ project.description }}</p>

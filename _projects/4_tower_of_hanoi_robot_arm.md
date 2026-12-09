@@ -1,23 +1,22 @@
 ---
-layout: page
-title: Voice-Commanded Robot Arm Solving the Tower of Hanoi
+layout: project
+title: Robotic Manipulation - Tower of Hanoi
 description: A 4-DoF ROS robot arm with OpenCV perception, GPT-4o voice-command parsing, a geometric IK solver, and microcontroller PID control.
 video: assets/video/tower-of-hanoi-card.mp4 # card video: short, muted loop (or use img: for a picture)
 importance: 8
 category: course
-organization: Robotics (PME 526000), NTHU
+organization: Robotics (PME526000), NTHU
 location: Hsinchu, Taiwan
-period: Feb – Jun 2025
+period: Spring 2025
+advisor: "Prof. Ting-Jen Yeh"
 keywords: [ROS, OpenCV, GPT-4o, Inverse Kinematics, PID Control]
-# links: # shown on the card after "Details"; one entry per link
-#   - name: Code
-#     url: https://...
+links: # shown on the card after "Details"; one entry per link
+  - name: Code
+    url: https://github.com/robonien/Robot-Arm-Manipulation---Tower-of-Hanoi
 #   - name: Report
 #     url: https://...
 related_publications: false
 ---
-
-**National Tsing Hua University** · Course project, Robotics (PME 526000) · Team of 3 · Advisor: Prof. Ting-Jen Yeh · Feb – Jun 2025
 
 ## Overview
 

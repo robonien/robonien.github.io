@@ -14,3 +14,10 @@ html {
   font-weight: inherit;
   -webkit-text-stroke: 0.4px currentColor;
 }
+
+// The theme bolds the first name in the About page title and the navbar name.
+// Show the whole name in one weight instead.
+.post-header .post-title .font-weight-bold,
+.navbar-brand.title .font-weight-bold {
+  font-weight: inherit !important;
+}

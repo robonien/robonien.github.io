@@ -1,0 +1,39 @@
+---
+layout: page
+---
+{% comment %}
+  Detail page for one entry in _projects/. The `description` is the one sentence for the
+  card on the projects page, so it is hidden here. Under the title go the location and
+  period from the front matter, except that a course project shows its organization (the
+  course and school) in place of the location; then the organization on its own line for
+  a non-course project without an advisor; then `advisor` (Markdown, so names and labs can
+  be links).
+{% endcomment %}
+{% assign is_course = false %}
+{% if page.category == "course" and page.organization %}{% assign is_course = true %}{% endif %}
+<p class="project-meta">
+  {% if is_course %}
+    <i class="fa-solid fa-book-open"></i> {{ page.organization }}
+  {% elsif page.location %}
+    <i class="fa-solid fa-location-dot"></i> {{ page.location }}
+  {% endif %}
+  {% if is_course or page.location %}{% if page.period %}&nbsp;·&nbsp;{% endif %}{% endif %}
+  {% if page.period %}<i class="fa-regular fa-calendar"></i> {{ page.period }}{% endif %}
+  {% if page.organization and is_course == false and page.advisor == blank %}
+    <br>{{ page.organization }}
+  {% endif %}
+  {% if page.advisor %}
+    <br>Advisor: {{ page.advisor | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+  {% endif %}
+</p>
+
+{{ content }}
+
+<style>
+  .post-description {
+    display: none;
+  }
+  .project-meta i {
+    color: var(--global-theme-color);
+  }
+</style>

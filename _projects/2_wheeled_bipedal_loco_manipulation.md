@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: Wheeled Bipedal Loco-Manipulation
 description: A diffusion-policy planner on top of an RL whole-body controller for a wheeled bipedal robot with a 6-DoF arm, plus iPhUMI, an iPhone-based handheld data-collection gripper.
 video: assets/video/wheeled-bipedal-card.mp4 # card video: short, muted loop (or use img: for a picture)
@@ -8,14 +8,13 @@ category: research
 organization: CSL @ Taipei Tech & REx Lab @ MIT
 location: Remote
 period: Jun 2026 – present
+advisor: "Morris Chen ([CSL @ Taipei Tech](https://www.csltaipeitech.com/)), [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/) ([REx Lab @ MIT](https://roboticexplorationlab.org/))"
 keywords: [Diffusion Policy, Reinforcement Learning, Isaac Lab, MuJoCo, UMI]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Code
 #     url: https://...
 related_publications: false
 ---
-
-**[CSL @ Taipei Tech](https://www.csltaipeitech.com/) & [REx Lab @ MIT](https://roboticexplorationlab.org/) (remote)** · Advisors: Morris Chen, [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/) · Jun 2026 – present
 
 ## Overview
 

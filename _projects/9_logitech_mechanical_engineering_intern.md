@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: Mechanical Engineering Intern
 description: Designed and prototyped an innovative gaming peripheral with the design thinking framework, from 3D CAD and embedded control to a production-ready prototype.
 img: assets/img/project/logitech-card.jpg # picture at the top of the card (or use video: for a clip)
@@ -11,8 +11,6 @@ period: Mar – Jun 2025
 keywords: [Design Thinking, PTC Creo, Arduino, PID Control, Reliability Testing]
 related_publications: false
 ---
-
-**Logitech** · Hsinchu, Taiwan · Mar – Jun 2025
 
 ## What I did
 

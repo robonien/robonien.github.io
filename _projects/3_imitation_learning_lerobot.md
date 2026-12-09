@@ -1,6 +1,6 @@
 ---
-layout: page
-title: Imitation Learning on Low-Cost Robot Arms
+layout: project
+title: "LeRobot: Imitation Learning on Low-Cost Robot Arms"
 description: Training and benchmarking ACT and Diffusion policies on Koch arms with LeRobot, with open-sourced demonstration data.
 video: assets/video/lerobot-shape-sorting-act.mp4 # card video: short, muted loop (or use img: for a picture)
 importance: 3
@@ -8,6 +8,7 @@ category: research
 organization: CSL @ Taipei Tech
 location: Taipei, Taiwan
 period: Jul – Aug 2025
+advisor: "Morris Chen ([CSL @ Taipei Tech](https://www.csltaipeitech.com/))"
 keywords: [LeRobot, ACT, Diffusion Policy, Imitation Learning, Hugging Face]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Dataset
@@ -16,8 +17,6 @@ keywords: [LeRobot, ACT, Diffusion Policy, Imitation Learning, Hugging Face]
 #     url: https://...
 related_publications: false
 ---
-
-**[CSL @ Taipei Tech](https://www.csltaipeitech.com/)** · Advisor: Morris Chen · Jul – Aug 2025
 
 ## Overview
 

@@ -4,12 +4,12 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Nien-Cheng
-middle_name: (Sam)
+middle_name:
 last_name: Wu
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Nien-Cheng (Sam) Wu, M.Sc. Robotics student at TU Delft, working on robot learning, world models, and aerial and mobile manipulation.
+  Nien-Cheng Wu, M.Sc. Robotics student at TU Delft, working on robot learning, world models, and aerial and mobile manipulation.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

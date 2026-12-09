@@ -1,20 +1,20 @@
 ---
-layout: page
-title: Loudspeaker Compensation Filter Design
+layout: project
+title: "DSP Challenge: Loudspeaker Compensation Filter Design"
 description: A digital compensation filter that corrects a loudspeaker–air–microphone system toward a desired model, extending the low end with a linear phase response.
+img: assets/img/project/dsp-loudspeaker-card.png # picture at the top of the card (or use video: for a clip)
 importance: 7
 category: course
-organization: Digital Signal Processing (PME 526800), NTHU
+organization: Digital Signal Processing (PME526800), NTHU
 location: Hsinchu, Taiwan
 period: Fall 2025
+advisor: "Prof. Mingsian R. Bai"
 keywords: [Python, System Identification, Inverse Filtering, Linear Phase, SciPy]
 links: # shown on the card after "Details"; one entry per link
   - name: Code
     url: https://github.com/robonien/DSP-Challenge
 related_publications: false
 ---
-
-**National Tsing Hua University** · Final project, Digital Signal Processing (PME 526800) · Fall 2025
 
 ## Overview
 

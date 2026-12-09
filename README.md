@@ -1,4 +1,4 @@
-# Nien-Cheng (Sam) Wu — Personal Website
+# Nien-Cheng Wu — Personal Website
 
 以 [al-folio](https://github.com/alshedivat/al-folio) v1 建立的個人學術網站，部署在 GitHub Pages。
 

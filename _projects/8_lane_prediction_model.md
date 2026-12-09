@@ -1,21 +1,20 @@
 ---
-layout: page
+layout: project
 title: Lane Prediction Model Training
 description: A lightweight CNN–RNN network for path, lane, and lead-vehicle prediction from driving video, aiming to match a pre-trained supercombo model with far less data and compute.
 img: assets/img/project/lane-prediction-results.jpg # picture at the top of the card (or use video: for a clip)
 importance: 9
 category: course
-organization: Introduction to Artificial Intelligence (PME 543900), NTHU
+organization: Introduction to Artificial Intelligence (PME543900), NTHU
 location: Hsinchu, Taiwan
-period: Sep – Dec 2024
+period: Fall 2024
+advisor: "Dr. Jinn-Liang Liu"
 keywords: [Machine Learning, Lane Prediction, CNNs, Cosine Learning Rate Decay]
-# links: # shown on the card after "Details"; one entry per link
-#   - name: Code
-#     url: https://...
+links: # shown on the card after "Details"; one entry per link
+  - name: Code
+    url: https://github.com/robonien/Lane-Prediction-Model-Training
 related_publications: false
 ---
-
-**National Tsing Hua University** · Term project, Introduction to Artificial Intelligence (PME 543900) · Advisor: Dr. Jinn-Liang Liu · Sep – Dec 2024
 
 ## Overview
 
