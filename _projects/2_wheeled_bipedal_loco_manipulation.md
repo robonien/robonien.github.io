@@ -15,7 +15,7 @@ keywords: [Diffusion Policy, Reinforcement Learning, Isaac Lab, MuJoCo, UMI]
 related_publications: false
 ---
 
-**CSL @ Taipei Tech & REx Lab @ MIT (remote)** · Advisors: Morris Chen, Juan Alvarez-Padilla · Jun 2026 – present
+**[CSL @ Taipei Tech](https://www.csltaipeitech.com/) & [REx Lab @ MIT](https://roboticexplorationlab.org/) (remote)** · Advisors: Morris Chen, [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/) · Jun 2026 – present
 
 ## Overview
 

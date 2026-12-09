@@ -15,7 +15,7 @@ keywords: [JEPA, World Models, Isaac Lab, Aerial Manipulation]
 related_publications: false
 ---
 
-**AMR Lab, TU Delft** · Advisor: Sihao Sun · Oct 2026 – present
+**[AMR Lab](https://autonomousrobots.nl/), TU Delft** · Advisor: [Dr. Sihao Sun](https://sihaosun.github.io/) · Oct 2026 – present
 
 ## Overview
 

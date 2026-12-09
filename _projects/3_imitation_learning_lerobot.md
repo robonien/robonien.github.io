@@ -17,7 +17,7 @@ keywords: [LeRobot, ACT, Diffusion Policy, Imitation Learning, Hugging Face]
 related_publications: false
 ---
 
-**CSL @ Taipei Tech** · Advisor: Morris Chen · Jul – Aug 2025
+**[CSL @ Taipei Tech](https://www.csltaipeitech.com/)** · Advisor: Morris Chen · Jul – Aug 2025
 
 ## Overview
 
