@@ -18,25 +18,21 @@ related_publications: false
 
 ## Overview
 
-<!-- TODO: 2–3 sentences on the problem and why it matters, in your own words. -->
-
-A hierarchical planner–controller for fast, obstacle-avoiding indoor flight in gym-pybullet-drones: a near-minimum-time global trajectory is optimized on a known map, and a nonlinear MPC tracks it while avoiding obstacles that were not on the map.
+A four-person course project: fly a quadrotor from a start to a goal as fast as possible while avoiding obstacles, in gym-pybullet-drones. The stack is hierarchical. A global planner optimizes a near-minimum-time trajectory on a known map, a nonlinear MPC tracks it while avoiding obstacles that were not on the map, and a low-level controller turns the plan into rotor speeds. I own the quadrotor model and the low-level controller.
 
 ## What I did
 
-- Designing near-minimum-time global trajectory optimization on a known map, tracked by a nonlinear MPC that avoids unforeseen obstacles.
-- The stack ends in a geometric SE(3) tracking controller (cascaded position/attitude loops and motor mixing) that consumes the full MPC prediction as time-indexed feedforward references.
-
-{% comment %}
-TODO: add a figure or video (put the file in assets/img/project/ or assets/video/), then move this
-block out of the comment tags:
+- Built the quadrotor model that the whole team's code builds on: 13-state rigid-body dynamics with unit quaternions in CasADi, used by both the trajectory optimizer and the MPC, together with the rotor allocation and mixer. I checked it against the simulator's own dynamics.
+- Implemented a geometric SE(3) tracking controller (position loop, attitude loop and motor mixing, after Lee et al.) that uses the planned thrust, attitude, angular velocity and angular acceleration as feedforward. It reads the plan as time-indexed references, so they keep advancing between MPC updates. On a figure-8 in PyBullet it tracks with **4.85 mm** position RMSE, versus about 6 cm for gym-pybullet-drones' built-in PID controller.
+- Wrote the report's sections on the robot model, the low-level controller and the quaternion parametrization.
 
 ## Media
 
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/project/quadrotor.jpg" title="..." class="img-fluid rounded z-depth-1" %}
+    {% include video.liquid path="assets/video/near-minimum-time-mpc-clutter-flight.mp4" class="img-fluid rounded z-depth-1" controls=true muted=true %}
   </div>
 </div>
-<div class="caption">Caption here.</div>
-{% endcomment %}
+<div class="caption">
+  My geometric controller flies the global plan through 20 spheres in PyBullet (green: planned near-minimum-time path, 3.44 s; red: flown path), at half speed with a chase-camera inset, then one orbit around the scene. Tracking RMSE 2.5 cm, minimum clearance 8.1 cm, no contacts. The MPC is not in the loop yet.
+</div>
