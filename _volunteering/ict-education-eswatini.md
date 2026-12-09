@@ -3,7 +3,7 @@ title: Captain, ICT Education Project - Eswatini Pilot Team
 description: Led the Eswatini pilot team of National Tsing Hua University's 2024 ICT Education Project.
 organization: NTHU International Volunteer Team
 location: Eswatini
-period: 2024 # TODO: exact months, e.g. Jul – Aug 2024
+period: Aug 2024
 img: assets/img/volunteering/eswatini-ict-class.jpg # picture at the top of the card
 importance: 3
 ---

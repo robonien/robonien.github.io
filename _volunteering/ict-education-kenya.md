@@ -3,7 +3,7 @@ title: Captain, ICT Education Project - Kenya B Team
 description: Led the Kenya B team of National Tsing Hua University's 2024 ICT Education Project.
 organization: NTHU International Volunteer Team
 location: Kenya
-period: 2024 # TODO: exact months, e.g. Jul – Aug 2024
+period: Jul 2024
 img: assets/img/volunteering/ict-education-kenya-card.jpg # picture at the top of the card
 importance: 4
 ---
