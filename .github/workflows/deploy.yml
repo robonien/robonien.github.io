@@ -60,6 +60,12 @@ on:
 permissions:
   contents: write
 
+# One deploy at a time: a newer push cancels an older run still in progress,
+# so an older build can never finish last and overwrite gh-pages.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
