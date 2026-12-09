@@ -2,9 +2,18 @@
 layout: page
 title: Imitation Learning on Low-Cost Robot Arms
 description: Training and benchmarking ACT and Diffusion policies on Koch arms with LeRobot, with open-sourced demonstration data.
-# img: assets/img/projects/lerobot.jpg  # TODO: card thumbnail (a frame from the videos below works well)
+video: assets/video/lerobot-shape-sorting-act.mp4 # card video: short, muted loop (or use img: for a picture)
 importance: 3
 category: research
+organization: CSL @ Taipei Tech
+location: Taipei, Taiwan
+period: Jul – Aug 2025
+keywords: [LeRobot, ACT, Diffusion Policy, Imitation Learning, Hugging Face]
+# links: # shown on the card after "Details"; one entry per link
+#   - name: Dataset
+#     url: https://huggingface.co/datasets/...
+#   - name: Code
+#     url: https://...
 related_publications: false
 ---
 

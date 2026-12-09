@@ -5,6 +5,13 @@ description: JEPA world models that plan from wrist-camera images, with a learne
 # img: assets/img/projects/aerial-manipulation.jpg  # TODO: card thumbnail
 importance: 1
 category: research
+organization: AMR Lab, TU Delft
+location: Delft, Netherlands
+period: Oct 2026 – present
+keywords: [JEPA, World Models, Isaac Lab, Aerial Manipulation]
+# links: # shown on the card after "Details"; one entry per link
+#   - name: Code
+#     url: https://...
 related_publications: false
 ---
 

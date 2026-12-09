@@ -2,9 +2,16 @@
 layout: page
 title: Wheeled Bipedal Loco-Manipulation
 description: A diffusion-policy planner on top of an RL whole-body controller for a wheeled bipedal robot with a 6-DoF arm, plus iPhUMI, an iPhone-based handheld data-collection gripper.
-# img: assets/img/projects/wheeled-bipedal.jpg  # TODO: card thumbnail
+video: assets/video/wheeled-bipedal-card.mp4 # card video: short, muted loop (or use img: for a picture)
 importance: 2
 category: research
+organization: CSL @ Taipei Tech & REx Lab @ MIT
+location: Remote
+period: Jun 2026 – present
+keywords: [Diffusion Policy, Reinforcement Learning, Isaac Lab, MuJoCo, UMI]
+# links: # shown on the card after "Details"; one entry per link
+#   - name: Code
+#     url: https://...
 related_publications: false
 ---
 
