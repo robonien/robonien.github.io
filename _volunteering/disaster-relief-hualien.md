@@ -1,6 +1,5 @@
 ---
 title: Post-Disaster Relief Volunteer
-description: Helped disaster victims in Hualien restore their homes.
 organization: Self-motivated
 location: Hualien, Taiwan
 period: Sep 2025
@@ -8,23 +7,8 @@ img: assets/img/volunteering/disaster-relief-hualien-card.jpg # picture at the t
 importance: 2
 ---
 
-<!-- TODO: Write this like a blog post, in your own words. Some ideas: why you decided to go,
-     what the work involved day to day, what you saw, what stayed with you. -->
+In September 2025, after the heavy rain of Super Typhoon Ragasa, the barrier lake on the Mataian River overflowed and sent a flood of muddy water through Guangfu Township in Hualien. Streets and homes were left buried under thick mud. In the days that followed, people from all over Taiwan took the train to Guangfu with rain boots and shovels to help residents dig out. They came to be called the "shovel superheroes" (鏟子超人). The Diplomat wrote about this wave of help in [When the Waters Rose: Taiwanese Solidarity in Guangfu](https://thediplomat.com/2025/10/when-the-waters-rose-taiwanese-solidarity-in-guangfu/).
 
-## What I did
+I joined the shovel superheroes too. Alongside the other volunteers, I helped shovel the mud out of residents' homes so that they could start getting their homes back.
 
-- Participated in Tzu Chi Foundation's post-disaster relief efforts to assist victims in home restoration.
-
-{% comment %}
-TODO: add photos. Put them in assets/img/volunteering/, then move this block out of the comment tags.
-Ask for consent before posting photos of residents.
-
-## Photos
-
-<div class="row">
-  <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/volunteering/hualien-1.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
-  </div>
-</div>
-<div class="caption">Caption here.</div>
-{% endcomment %}
+P.S. My hands were in the mud most of the time, so I hardly took any photos. I only have this one shown on the cover.

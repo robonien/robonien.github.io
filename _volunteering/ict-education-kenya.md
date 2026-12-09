@@ -1,13 +1,14 @@
 ---
 title: Captain, ICT Education Project - Kenya B Team
 organization: NTHU International Volunteer Team
+organization_url: https://www.instagram.com/nthu_africa
 location: Kenya
 period: Jul 2024
 img: assets/img/volunteering/ict-education-kenya-card.jpg # picture at the top of the card
 importance: 4
 ---
 
-The NTHU International Volunteer Team ([NTHU Africa Team](https://www.instagram.com/nthu_africa)) has run ICT (information and communications technology) education programs in Tanzania since 2008 and in Kenya since 2015. Over the past decade the teams have delivered more than 1,800 refurbished computers and set up over 100 computer classrooms, reaching around 100,000 children. In 2023 the Kenya team was the first to return on-site after the pandemic.
+The NTHU International Volunteer Team has run ICT (information and communications technology) education programs in Tanzania since 2008 and in Kenya since 2015. Over the past decade the teams have delivered more than 1,800 refurbished computers and set up over 100 computer classrooms, reaching around 100,000 children. In 2023 the Kenya team was the first to return on-site after the pandemic.
 
 In 2024 the Tanzania team, which had planned to return that year, was merged into the Kenya program because of a red travel alert for Tanzania, so the Kenya project ran on two separate routes, A and B. I was captain of the B team.
 
@@ -49,20 +50,3 @@ ICT education takes long-term commitment, and after the pandemic the key is resi
 - Excellence Award (Service Impact & Evaluation), Ministry of Education Youth Overseas Volunteer Service Outstanding Team Competition, 2024
 - Tzu Chi Foundation "Young善行動" College Volunteer Service Grant Program, 2024
 - ASUS Foundation Youth International Volunteer Program, 2024
-
-{% comment %}
-TODO: add photos. Put them in assets/img/volunteering/, then move this block out of the comment tags.
-Photos of children or community members need their consent before going online.
-
-## Photos
-
-<div class="row">
-  <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/volunteering/kenya-1.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
-  </div>
-  <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/volunteering/kenya-2.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
-  </div>
-</div>
-<div class="caption">Caption here.</div>
-{% endcomment %}

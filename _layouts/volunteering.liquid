@@ -4,9 +4,17 @@ layout: page
 {% comment %}
   Detail page for one entry in _volunteering/. It adds the organization, place and
   period from the front matter above the write-up, then shows the write-up itself.
+  With `organization_url` the organization name links to that site (only here: the
+  card on the volunteering page is itself one big link, so it can't hold another).
 {% endcomment %}
 <p class="volunteering-meta">
-  {% if page.organization %}<strong>{{ page.organization }}</strong>{% endif %}
+  {% if page.organization %}
+    {% if page.organization_url %}
+      <strong><a href="{{ page.organization_url }}" target="_blank" rel="external nofollow noopener">{{ page.organization }}</a></strong>
+    {% else %}
+      <strong>{{ page.organization }}</strong>
+    {% endif %}
+  {% endif %}
   {% if page.location %}<span><i class="fa-solid fa-location-dot"></i> {{ page.location }}</span>{% endif %}
   {% if page.period %}<span><i class="fa-regular fa-calendar"></i> {{ page.period }}</span>{% endif %}
 </p>
