@@ -6,9 +6,10 @@ video: assets/video/lerobot-shape-sorting-act.mp4 # card video: short, muted loo
 importance: 3
 category: research
 organization: CSL @ Taipei Tech
-location: Taipei, Taiwan
+program: Undergraduate Research Opportunities Program (UROP)
+location: "[CSL @ Taipei Tech](https://www.csltaipeitech.com/)"
 period: Jul – Aug 2025
-advisor: "Morris Chen ([CSL @ Taipei Tech](https://www.csltaipeitech.com/))"
+advisor: "Morris Chen"
 keywords: [LeRobot, ACT, Diffusion Policy, Imitation Learning, Hugging Face]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Dataset

@@ -6,9 +6,10 @@ img: assets/img/project/mems-gyroscope-card.jpg # picture at the top of the card
 importance: 5
 category: research
 organization: National Tsing Hua University
-location: Hsinchu, Taiwan
+program: Bachelor Thesis
+location: "[RF MicroSystems Lab @ NTHU](https://nems.site.nthu.edu.tw/var/file/302/1302/img/4013/index.htm)"
 period: Sep 2023 – Jan 2025
-advisor: "Prof. Sheng-Shian Li (National Tsing Hua University)"
+advisor: "Prof. Sheng-Shian Li"
 keywords: [MEMS Gyroscope, PCB Design, Analog Circuits, Oscillator, Demodulation]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Report

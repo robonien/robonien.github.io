@@ -3,19 +3,22 @@ layout: page
 ---
 {% comment %}
   Detail page for one entry in _projects/. The `description` is the one sentence for the
-  card on the projects page, so it is hidden here. Under the title go the location and
-  period from the front matter, except that a course project shows its organization (the
+  card on the projects page, so it is hidden here. Under the title go `program` (such as a thesis or a research
+  program) on its own line if set, then the location and period from the front matter, except that a course project shows its organization (the
   course and school) in place of the location; then the organization on its own line for
-  a non-course project without an advisor; then `advisor` (Markdown, so names and labs can
-  be links).
+  a non-course project without an advisor; then `advisor`. Both `location` and `advisor` are Markdown, so labs and names can
+  be links.
 {% endcomment %}
 {% assign is_course = false %}
 {% if page.category == "course" and page.organization %}{% assign is_course = true %}{% endif %}
 <p class="project-meta">
+  {% if page.program %}
+    <i class="fa-solid fa-graduation-cap"></i> {{ page.program }}<br>
+  {% endif %}
   {% if is_course %}
     <i class="fa-solid fa-book-open"></i> {{ page.organization }}
   {% elsif page.location %}
-    <i class="fa-solid fa-location-dot"></i> {{ page.location }}
+    <i class="fa-solid fa-location-dot"></i> {{ page.location | markdownify | remove: '<p>' | remove: '</p>' | strip }}
   {% endif %}
   {% if is_course or page.location %}{% if page.period %}&nbsp;·&nbsp;{% endif %}{% endif %}
   {% if page.period %}<i class="fa-regular fa-calendar"></i> {{ page.period }}{% endif %}

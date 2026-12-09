@@ -6,9 +6,9 @@ video: assets/video/aerial-manipulation-card.mp4 # card video: short, muted loop
 importance: 1
 category: research
 organization: AMR Lab, TU Delft
-location: Delft, Netherlands
+location: "[AMR Lab @ TU Delft](https://autonomousrobots.nl/)"
 period: Oct 2026 – present
-advisor: "[Dr. Sihao Sun](https://sihaosun.github.io/) ([AMR Lab](https://autonomousrobots.nl/), TU Delft)"
+advisor: "[Dr. Sihao Sun](https://sihaosun.github.io/)"
 keywords: [JEPA, World Models, MuJoCo, Aerial Manipulation]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Code

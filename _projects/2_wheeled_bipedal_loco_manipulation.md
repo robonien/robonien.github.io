@@ -6,9 +6,9 @@ video: assets/video/wheeled-bipedal-card.mp4 # card video: short, muted loop (or
 importance: 2
 category: research
 organization: CSL @ Taipei Tech & REx Lab @ MIT
-location: Remote
+location: "Remote ([CSL @ Taipei Tech](https://www.csltaipeitech.com/) & [REx Lab @ MIT](https://roboticexplorationlab.org/))"
 period: Jun 2026 – present
-advisor: "Morris Chen ([CSL @ Taipei Tech](https://www.csltaipeitech.com/)), [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/) ([REx Lab @ MIT](https://roboticexplorationlab.org/))"
+advisor: "Morris Chen, [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/)"
 keywords: [Diffusion Policy, Reinforcement Learning, Isaac Lab, MuJoCo, UMI]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Code
