@@ -11,11 +11,9 @@ location: "[CSL @ Taipei Tech](https://www.csltaipeitech.com/)"
 period: Jul – Aug 2025
 advisor: "Morris Chen"
 keywords: [LeRobot, ACT, Diffusion Policy, Imitation Learning, Hugging Face]
-# links: # shown on the card after "Details"; one entry per link
-#   - name: Dataset
-#     url: https://huggingface.co/datasets/...
-#   - name: Code
-#     url: https://...
+links: # shown on the card after "Details"; one entry per link
+  - name: Hugging Face
+    url: https://huggingface.co/nienhf666
 related_publications: false
 ---
 
