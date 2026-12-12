@@ -31,7 +31,7 @@ Hi! I'm Nien-Cheng Wu, an M.Sc. student in Robotics at Delft University of Techn
 
 I work with [Dr. Sihao Sun](https://sihaosun.github.io/) at the [AMR Lab](https://autonomousrobots.nl/) on **world models for aerial manipulation**. Remotely, I'm working with Morris Chen ([CSL @ Taipei Tech](https://www.csltaipeitech.com/)) and [Juan Alvarez-Padilla](https://juanalvarezpadilla.com/) ([REx Lab @ MIT](https://roboticexplorationlab.org/)) on **Pineapple wheeled bipedal robot loco-manipulation**.
 
-Before TU Delft, I earned my B.S. in Power Mechanical Engineering at National Tsing Hua University (NTHU), Taiwan, and graduated with the **Dr. I-Chi Mei Memorial Medal**. During my undergraduate studies, I interned as a mechanical engineer at Logitech.
+Before TU Delft, I earned my B.S. in Power Mechanical Engineering at [National Tsing Hua University](https://nthu-en.site.nthu.edu.tw/) (NTHU), Taiwan, and graduated with the **Dr. I-Chi Mei Memorial Medal**. During my undergraduate studies, I interned as a mechanical engineer at Logitech.
 
 **Research interests:** robot learning, world models, hierarchical planning and whole-body control, aerial and mobile manipulation.
 

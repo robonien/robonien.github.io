@@ -9,7 +9,7 @@ organization: National Tsing Hua University
 program: Bachelor Thesis
 location: "[RF MicroSystems Lab @ NTHU](https://nems.site.nthu.edu.tw/var/file/302/1302/img/4013/index.htm)"
 period: Sep 2023 – Jan 2025
-advisor: "Prof. Sheng-Shian Li"
+advisor: "[Prof. Sheng-Shian Li](https://pme.site.nthu.edu.tw/p/406-1308-74023,r4027.php?Lang=en)"
 keywords: [MEMS Gyroscope, PCB Design, Analog Circuits, Oscillator, Demodulation]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Report

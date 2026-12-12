@@ -8,7 +8,7 @@ category: course
 organization: Robotics (PME526000), NTHU
 location: Hsinchu, Taiwan
 period: Spring 2025
-advisor: "Prof. Ting-Jen Yeh"
+advisor: "[Prof. Ting-Jen Yeh](https://pme.site.nthu.edu.tw/p/406-1308-74008,r4027.php?Lang=en)"
 keywords: [ROS, OpenCV, GPT-4o, Inverse Kinematics, PID Control]
 links: # shown on the card after "Details"; one entry per link
   - name: Code

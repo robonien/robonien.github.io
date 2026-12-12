@@ -8,7 +8,7 @@ category: course
 organization: Digital Signal Processing (PME526800), NTHU
 location: Hsinchu, Taiwan
 period: Fall 2025
-advisor: "Prof. Mingsian R. Bai"
+advisor: "[Prof. Mingsian R. Bai](https://pme.site.nthu.edu.tw/p/406-1308-73986,r4027.php?Lang=en)"
 keywords: [Python, System Identification, Inverse Filtering, Linear Phase, SciPy]
 links: # shown on the card after "Details"; one entry per link
   - name: Code

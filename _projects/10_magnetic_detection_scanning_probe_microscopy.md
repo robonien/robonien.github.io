@@ -8,7 +8,7 @@ category: work
 organization: Control & Micromanipulation Lab @ NTHU
 location: Control & Micromanipulation Lab @ NTHU
 period: Feb – Jun 2025
-advisor: "Prof. Chia-Hsiang Menq"
+advisor: "[Prof. Chia-Hsiang Menq](https://pme.site.nthu.edu.tw/p/406-1308-263043,r4027.php?Lang=en)"
 keywords: [Scanning Probe Microscopy, Magnetic Detection, FPGA, ADC/DAC, Hardware Integration]
 # links: # shown on the card after "Details"; one entry per link
 #   - name: Code

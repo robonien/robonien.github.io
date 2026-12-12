@@ -6,8 +6,9 @@ img: assets/img/project/logitech-card.jpg # picture at the top of the card (or u
 importance: 10
 category: work
 organization: Logitech
-location: Hsinchu, Taiwan
+location: Logitech (Hsinchu, Taiwan)
 period: Mar – Jun 2025
+advisor: "Conrad Sun"
 keywords: [Design Thinking, PTC Creo, Arduino, PID Control, Reliability Testing]
 related_publications: false
 ---
