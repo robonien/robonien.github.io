@@ -2,6 +2,7 @@
 layout: project
 title: Teaching Assistant
 description: Led TA sessions that walked students through problems, answered their questions, and graded homework and exams.
+img: assets/img/project/control-system-ta-card.jpg # picture at the top of the card (or use video: for a clip)
 importance: 11
 category: work
 organization: Control System I (PME320701), NTHU
