@@ -27,8 +27,8 @@ I trained and deployed ACT and Diffusion policies on Koch robot arms using the [
 
 ## What I did
 
-- Trained and deployed ACT and Diffusion policies on Koch robot arms through LeRobot, benchmarking their performance on a carefully designed task.
-- Open-sourced the collected demonstration data on Hugging Face. <!-- TODO: add the dataset link -->
+- Trained and deployed ACT and Diffusion policies on Koch robot arms through LeRobot, benchmarking their performance on carefully designed tasks.
+- Open-sourced the collected demonstration data and trained policy on [Hugging Face](https://huggingface.co/nienhf666).
 - Rebuilt parts of the hardware to reduce the arm's shaking and improve the quality of human demonstrations.
 
 ## Results
