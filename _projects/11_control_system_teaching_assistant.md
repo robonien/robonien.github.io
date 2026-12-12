@@ -5,7 +5,7 @@ description: Led TA sessions that walked students through problems, answered the
 importance: 11
 category: work
 organization: Control System I (PME320701), NTHU
-location: "[National Tsing Hua University](https://nthu-en.site.nthu.edu.tw/) (Hsinchu, Taiwan)"
+location: Control System I (PME320701), NTHU
 period: Fall 2024
 advisor: "[Prof. Cheng-Hsien Liu](https://pme.site.nthu.edu.tw/p/406-1308-74015,r10230.php?Lang=en)"
 keywords: [Control Systems, Teaching, TA Sessions, Grading]

@@ -8,7 +8,7 @@ category: course
 organization: Introduction to Artificial Intelligence (PME543900), NTHU
 location: Hsinchu, Taiwan
 period: Fall 2024
-advisor: "Prof. Jinn-Liang Liu"
+advisor: "[Prof. Jinn-Liang Liu](http://mx.nthu.edu.tw/~jlliu/)"
 keywords: [Machine Learning, Lane Prediction, CNNs, Cosine Learning Rate Decay]
 links: # shown on the card after "Details"; one entry per link
   - name: Code
